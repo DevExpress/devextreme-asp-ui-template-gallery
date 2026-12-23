@@ -55,6 +55,7 @@ The UI Template Gallery includes the following templates:
 - [Get the key](https://docs.devexpress.com/GeneralInformation/116042/nuget/obtain-your-nuget-feed-credentials#devexpresscom-online-nuget-feed-any-os) and update the [Nuget.config](https://github.com/DevExpress/devextreme-asp-ui-template-gallery/blob/dev/NuGet.config) file.
 - Install .NET SDK if necessary ([download](https://dotnet.microsoft.com/en-us/download)).
 - Run the `dotnet run` command in the terminal from the project root folder.
+- Use `dotnet watch` for .NET Hot Reload.
 
 ## Project Structure
 
