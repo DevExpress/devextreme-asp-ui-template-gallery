@@ -44,13 +44,13 @@
     <Content Remove="Views\PlanningTasks\_TaskListScrollView.cshtml" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AspNetCore.SassCompiler" Version="1.83.1" />
+    <PackageReference Include="AspNetCore.SassCompiler" Version="1.109.0" />
     <PackageReference Include="DevExtreme.AspNet.Data" Version="6.0.1" />
     <PackageReference Include="DevExtreme.AspNet.Core" Version="26.2.*" />
     <PackageReference Include="Microsoft.EntityFrameworkCore" Version="11.0.1" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="11.0.1" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.1" />
-    <PackageReference Include="Microsoft.TypeScript.MSBuild" Version="5.7.1">
+    <PackageReference Include="Microsoft.TypeScript.MSBuild" Version="5.9.3">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
