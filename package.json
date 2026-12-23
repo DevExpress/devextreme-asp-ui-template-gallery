@@ -13,13 +13,13 @@
     "devextreme-dist": "^26.2",
     "devextreme-exceljs-fork": "^6.0.1",
     "file-saver": "2.0.5",
-    "jquery": "3.7.1",
+    "jquery": "4.1.0",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.9",
     "jszip": "3.10.2"
   },
   "devDependencies": {
-    "@types/jquery": "3.5.34",
+    "@types/jquery": "4.0.1",
     "typescript": "^5.7.2"
   }
 }

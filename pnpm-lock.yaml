@@ -16,7 +16,7 @@ importers:
         version: 26.2.3
       devextreme-aspnet-data:
         specifier: ^6.0.1
-        version: 6.0.1(devextreme@26.2.3)(jquery@3.7.1)
+        version: 6.0.1(devextreme@26.2.3)(jquery@4.1.0)
       devextreme-dist:
         specifier: ^26.2
         version: 26.2.3
@@ -27,8 +27,8 @@ importers:
         specifier: 2.0.5
         version: 2.0.5
       jquery:
-        specifier: 3.7.1
-        version: 3.7.1
+        specifier: 4.1.0
+        version: 4.1.0
       jspdf:
         specifier: ^4.2.1
         version: 4.2.1
@@ -40,8 +40,8 @@ importers:
         version: 3.10.2
     devDependencies:
       '@types/jquery':
-        specifier: 3.5.34
-        version: 3.5.34
+        specifier: 4.0.1
+        version: 4.0.1
       typescript:
         specifier: ^5.7.2
         version: 5.9.3
@@ -68,17 +68,14 @@ packages:
   '@preact/signals-core@1.14.4':
     resolution: {integrity: sha512-HNB6HYeYKhQbJ1aKl+YRjrS4+QWHLKX6qKoUsfS/m0vqzsVaEBiZiaKbG/e+NKk2ch5ALQr/ihWaMHxiCuuWHA==}
 
-  '@types/jquery@3.5.34':
-    resolution: {integrity: sha512-3m3939S3erqmTLJANS/uy0B6V7BorKx7RorcGZVjZ62dF5PAGbKEDZK1CuLtKombJkFA2T1jl8LAIIs7IV6gBQ==}
+  '@types/jquery@4.0.1':
+    resolution: {integrity: sha512-9a59A/tycXgYuPABcp6/3spSShn0NT2UOM4EfHvMumjYi4lJWTsK5SZWjhx3yRm9IHGCeWXdV2YfNsrWrft/CA==}
 
   '@types/pako@2.0.4':
     resolution: {integrity: sha512-VWDCbrLeVXJM9fihYodcLiIv0ku+AlOa/TQ1SvYOaBuyrSKgEcro95LJyIsJ4vSo6BXIxOKxiJAat04CmST9Fw==}
 
   '@types/raf@3.4.3':
     resolution: {integrity: sha512-c4YAvMedbPZ5tEyxzQdMoOhhJ4RD3rngZIdwC2/qDN3d7JpEhB6fiBRKVY1lg5B7Wk+uPBjn5f39j1/2MY1oOw==}
-
-  '@types/sizzle@2.3.10':
-    resolution: {integrity: sha512-TC0dmN0K8YcWEAEfiPi5gJP14eJe30TTGjkvek3iM/1NdHHsdCA/Td6GvNndMOo/iSnIsZ4HuuhrYPDAmbxzww==}
 
   '@types/trusted-types@2.0.7':
     resolution: {integrity: sha512-ScaPdn1dQczgbl0QFTeTOmVHFULt394XJgOQNoyVhZ6r2vLnMLJfBPd53SB52T/3G36VI1/g2MZaX0cwDuXsfw==}
@@ -182,8 +179,8 @@ packages:
   isarray@1.0.0:
     resolution: {integrity: sha512-VLghIWNM6ELQzo7zwmcg0NmTVyWKYjvIeM83yjp0wRDTmUnrM678fQbcKBo6n2CJEF0szoG//ytg+TKla89ALQ==}
 
-  jquery@3.7.1:
-    resolution: {integrity: sha512-m4avr8yL8kmFN8psrbFFFmB/If14iN5o9nw/NgnnM+kybDJpRsAynV2BsfpTYrTRysYUdADVD7CkUUizgkpLfg==}
+  jquery@4.1.0:
+    resolution: {integrity: sha512-tnN2N83S+xD3yhmdBP4nnJ1XOO0Fl586rG23FA5h/JAe8XN3W9a1zGwDMltBptn+UpcqEKicnO61+jQ0EiF2fw==}
 
   jspdf-autotable@5.0.9:
     resolution: {integrity: sha512-wIOG2ggjG6Y7qvqjgFACZZeu+oHxoxrhwCn1lTMxjPhojLVVvu2U2yS2srVCYl0CXe6pqiG/jQMIIS0CFn1ssw==}
@@ -321,16 +318,12 @@ snapshots:
 
   '@preact/signals-core@1.14.4': {}
 
-  '@types/jquery@3.5.34':
-    dependencies:
-      '@types/sizzle': 2.3.10
+  '@types/jquery@4.0.1': {}
 
   '@types/pako@2.0.4': {}
 
   '@types/raf@3.4.3':
     optional: true
-
-  '@types/sizzle@2.3.10': {}
 
   '@types/trusted-types@2.0.7':
     optional: true
@@ -373,10 +366,10 @@ snapshots:
       '@devexpress/utils': 2.1.5
       tslib: 2.3.1
 
-  devextreme-aspnet-data@6.0.1(devextreme@26.2.3)(jquery@3.7.1):
+  devextreme-aspnet-data@6.0.1(devextreme@26.2.3)(jquery@4.1.0):
     dependencies:
       devextreme: 26.2.3
-      jquery: 3.7.1
+      jquery: 4.1.0
 
   devextreme-dist@26.2.3: {}
 
@@ -462,7 +455,7 @@ snapshots:
 
   isarray@1.0.0: {}
 
-  jquery@3.7.1: {}
+  jquery@4.1.0: {}
 
   jspdf-autotable@5.0.9(jspdf@4.2.1):
     dependencies:
