@@ -44,7 +44,7 @@ The UI Template Gallery includes the following templates:
 ### Windows
 
 - Clone this repository.
-- Open the solution in Visual Studio 2022 or later.
+- Open the solution in Visual Studio 2026 or later.
 - If DevExpress Local Nuget feed did not restore automatically, [get the key](https://docs.devexpress.com/GeneralInformation/116042/nuget/obtain-your-nuget-feed-credentials#devexpresscom-online-nuget-feed-any-os) and update the [Nuget.config](https://github.com/DevExpress/devextreme-asp-ui-template-gallery/blob/dev/NuGet.config) file.
 - Run the project (`F5`).
 
@@ -55,6 +55,7 @@ The UI Template Gallery includes the following templates:
 - [Get the key](https://docs.devexpress.com/GeneralInformation/116042/nuget/obtain-your-nuget-feed-credentials#devexpresscom-online-nuget-feed-any-os) and update the [Nuget.config](https://github.com/DevExpress/devextreme-asp-ui-template-gallery/blob/dev/NuGet.config) file.
 - Install .NET SDK if necessary ([download](https://dotnet.microsoft.com/en-us/download)).
 - Run the `dotnet run` command in the terminal from the project root folder.
+- Use `dotnet watch` for .NET Hot Reload.
 
 ## Project Structure
 

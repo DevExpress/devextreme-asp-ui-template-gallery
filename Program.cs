@@ -12,10 +12,6 @@ builder.Services.AddSassCompiler();
 #endif
 viewBuilder.AddJsonOptions(options => options.JsonSerializerOptions.PropertyNamingPolicy = null);
 
-if (builder.Environment.IsDevelopment()) {
-    viewBuilder.AddRazorRuntimeCompilation();
-}
-
 builder.Services.AddHttpClient();
 
 builder.Services.AddMemoryCache();
