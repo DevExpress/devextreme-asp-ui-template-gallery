@@ -98,7 +98,6 @@
             });
         });
         updateSidePanel();
-        // @ts-expect-error  experimental feature
         window.navigation.addEventListener("navigate", (e) => {
             const treeMenu = getMenu();
             const items = treeMenu.option("items");
