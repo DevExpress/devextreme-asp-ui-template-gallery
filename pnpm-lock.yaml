@@ -21,8 +21,8 @@ importers:
         specifier: ^26.2
         version: 26.2.3
       devextreme-exceljs-fork:
-        specifier: ^5.0.0
-        version: 5.0.0
+        specifier: ^6.0.1
+        version: 6.0.1
       file-saver:
         specifier: 2.0.5
         version: 2.0.5
@@ -60,6 +60,10 @@ packages:
 
   '@fast-csv/parse@5.0.8':
     resolution: {integrity: sha512-i2R1TWa2tgRn9YEsNplzdCv0z8J1O85nUIqPdAQtQOheZ+Pw/3AhekI27Yp095r7qSJK0l8KwphK8WzB3aCtog==}
+
+  '@noble/hashes@2.5.1':
+    resolution: {integrity: sha512-mhnBGOEFngMqupzVZ3fN0kiDrb5SMM9mXnG3FE4FlUSR+wRlaUr1P5GGvTc7aaiZfW5ZtDwPMILuy7IyNpIE4g==}
+    engines: {node: '>= 20.19.0'}
 
   '@preact/signals-core@1.14.4':
     resolution: {integrity: sha512-HNB6HYeYKhQbJ1aKl+YRjrS4+QWHLKX6qKoUsfS/m0vqzsVaEBiZiaKbG/e+NKk2ch5ALQr/ihWaMHxiCuuWHA==}
@@ -117,8 +121,8 @@ packages:
   devextreme-dist@26.2.3:
     resolution: {integrity: sha512-fdo+cpV0NZmSlGa9p7nqpKb7lmqEHB941gDA44CUtG5UpDrj7f6EU9QQGbiRl8wY1+nmQDP++IG4uCYjRqQFfQ==}
 
-  devextreme-exceljs-fork@5.0.0:
-    resolution: {integrity: sha512-pOp1d3IqKcD43Xw4icnwCTlbzBsFRO4kQtHtaGMZOubgMmlxFvCKQxDrZhC4gzFFc1bUhgWcsxCcQ4pJFPV2nQ==}
+  devextreme-exceljs-fork@6.0.1:
+    resolution: {integrity: sha512-7IvqBwugS+ZR50dwjC82pHUEZ5PujrlOQuPSOPd855qPLgn9GzDibmTFoZM74Se9AkKodksTEVh+3UypOylkXw==}
     engines: {node: '>=22.21.1'}
 
   devextreme-quill@1.8.0:
@@ -313,6 +317,8 @@ snapshots:
 
   '@fast-csv/parse@5.0.8': {}
 
+  '@noble/hashes@2.5.1': {}
+
   '@preact/signals-core@1.14.4': {}
 
   '@types/jquery@3.5.34':
@@ -374,8 +380,9 @@ snapshots:
 
   devextreme-dist@26.2.3: {}
 
-  devextreme-exceljs-fork@5.0.0:
+  devextreme-exceljs-fork@6.0.1:
     dependencies:
+      '@noble/hashes': 2.5.1
       dayjs: 1.11.23
       fast-csv: 5.0.8
       jszip: 3.10.2
