@@ -16,7 +16,7 @@ importers:
         version: 26.2.3
       devextreme-aspnet-data:
         specifier: ^6.0.1
-        version: 6.0.1(devextreme@26.2.3)(jquery@3.7.1)
+        version: 6.0.1(devextreme@26.2.3)(jquery@3.8.0)
       devextreme-dist:
         specifier: ^26.2
         version: 26.2.3
@@ -27,8 +27,8 @@ importers:
         specifier: 2.0.5
         version: 2.0.5
       jquery:
-        specifier: 3.7.1
-        version: 3.7.1
+        specifier: 3.8.0
+        version: 3.8.0
       jspdf:
         specifier: ^4.2.1
         version: 4.2.1
@@ -178,8 +178,8 @@ packages:
   isarray@1.0.0:
     resolution: {integrity: sha512-VLghIWNM6ELQzo7zwmcg0NmTVyWKYjvIeM83yjp0wRDTmUnrM678fQbcKBo6n2CJEF0szoG//ytg+TKla89ALQ==}
 
-  jquery@3.7.1:
-    resolution: {integrity: sha512-m4avr8yL8kmFN8psrbFFFmB/If14iN5o9nw/NgnnM+kybDJpRsAynV2BsfpTYrTRysYUdADVD7CkUUizgkpLfg==}
+  jquery@3.8.0:
+    resolution: {integrity: sha512-AOYt0viqPysMUTq45O8gF9DuOnBT3Il/8WtM/TT8z/2QeGsZ70ImwSJtNFxznn2R71v8yIgaEunOGo82OY/f0g==}
 
   jspdf-autotable@5.0.9:
     resolution: {integrity: sha512-wIOG2ggjG6Y7qvqjgFACZZeu+oHxoxrhwCn1lTMxjPhojLVVvu2U2yS2srVCYl0CXe6pqiG/jQMIIS0CFn1ssw==}
@@ -367,10 +367,10 @@ snapshots:
       '@devexpress/utils': 2.1.5
       tslib: 2.3.1
 
-  devextreme-aspnet-data@6.0.1(devextreme@26.2.3)(jquery@3.7.1):
+  devextreme-aspnet-data@6.0.1(devextreme@26.2.3)(jquery@3.8.0):
     dependencies:
       devextreme: 26.2.3
-      jquery: 3.7.1
+      jquery: 3.8.0
 
   devextreme-dist@26.2.3: {}
 
@@ -455,7 +455,7 @@ snapshots:
 
   isarray@1.0.0: {}
 
-  jquery@3.7.1: {}
+  jquery@3.8.0: {}
 
   jspdf-autotable@5.0.9(jspdf@4.2.1):
     dependencies:
