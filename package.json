@@ -7,10 +7,10 @@
     "node": "^24.15.0"
   },
   "dependencies": {
-    "devexpress-gantt": "^4.1.69",
-    "devextreme": "^25.2",
-    "devextreme-aspnet-data": "^5.1.0",
-    "devextreme-dist": "^25.2",
+    "devexpress-gantt": "^4.1.73",
+    "devextreme": "^26.2",
+    "devextreme-aspnet-data": "^6.0.1",
+    "devextreme-dist": "^26.2",
     "devextreme-exceljs-fork": "^5.0.0",
     "file-saver": "2.0.5",
     "jquery": "3.7.1",
