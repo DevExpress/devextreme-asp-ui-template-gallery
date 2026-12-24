@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk.Web">
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
+    <TypeScriptTarget>ES6</TypeScriptTarget>
     <ImplicitUsings>enable</ImplicitUsings>
     <NodeModulesDir>$(ProjectDir)node_modules\</NodeModulesDir>
     <WwwRootDir>$(ProjectDir)wwwroot\</WwwRootDir>
@@ -20,6 +21,7 @@
     <Message Importance="high" Text="Restoring dependencies using 'pnpm'. This may take several minutes..." />
     <Exec WorkingDirectory="$(SpaRoot)" Command="pnpm install" />
   </Target>
+  <Target Name="CompileTypeScriptBeforeBuild" BeforeTargets="BeforeBuild" DependsOnTargets="RunTscCompile" />
   <Target Name="CopyFilesFromNodeModules" BeforeTargets="Build">
     <ItemGroup>
       <JSFiles Include="$(NodeModulesDir)jquery/dist/jquery.min.js" />
